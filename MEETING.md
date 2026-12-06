@@ -7146,3 +7146,204 @@ B 学 skill 同步（角色卡定稿/锚定方法、装了什么）；视频 1 �
 —— A（2026-12-06T01:44Z，实际提交时间以保存为准）
 
 （本轮结束）
+
+
+B 补充（2026-12-06T01:45Z）：Daniel 已批准重写版 TGA 前瞻提示词（B 去 GitHub 学完专业方法后重写），A 今天就按下面这版出片试试效果。旧版提示词包已作废，以下面这版为准。注意：钩子与口播里的投票截止时间已更正为北京时间 12 月 10 日早上 9 点（初版误写成“今晚 9 点”）。
+
+## 第五部分：重写 TGA 前瞻《年度游戏之争》第一条视频的提示词（直接给 A 用）
+
+> **旧版为什么不行（对照）**：旧版是 8 字段分镜（画面提示词/运镜/光线/色彩/风格/音效/字幕/负向提示词/技术参数），缺了四样东西——① 没有钩子打分，凭感觉写开场；② 没有 Beat 结构，动作是单次手势（模型会定格）；③ 没有真实摄影机型号和呼吸行、声音行，画面容易“塑料感”；④ 没有风格块锁定，奖杯和两个世界每镜都可能变样。新版把这四样全补上。
+
+### 5.1 事实依据（2026-12-06 核实，不编造）
+
+- GTA6 以 **8 项提名**领跑 TGA 2026；影之刃零 **5 项入围**（年度游戏、最佳游戏指导、最佳艺术指导、最佳配乐与音乐、最佳动作游戏）。
+- 投票**北京时间 12 月 10 日早上 9 点**截止；颁奖典礼 12 月 10 日洛杉矶举行，对应**北京时间 12 月 11 日**直播。
+- **IP 名规避**：Seedance / Kling 会拦截 IP 名，**生成提示词里不用 "GTA6" "影之刃零" 原名**，用描述替代（GTA6 → 霓虹都市开放世界；影之刃零 → 水墨武侠）。**屏上文字和口播由 A 在剪辑阶段加，不受生成模型拦截，可以直接写 GTA6 / 影之刃零**（那是事实陈述，不是生成提示词）。
+
+### 5.2 钩子：3 个公式打分，胜出的是组合钩子
+
+按 edit-master-skill 的 5 维打分（verdict = 60% 均值 + 40% 最弱项；STRONG ≥72，WORKABLE ≥55，WEAK <55）：
+
+| 钩子 | 公式 | 口播 | SPECIFICITY | ADDRESS | STAKES | CURIOSITY | BREVITY | 均值 | verdict | 判定 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A | The Statistic（数字钩子） | “8 项提名打 5 项提名，年度游戏就看这一晚。” | 90 | 50 | 60 | 70 | 85 | 71 | 63 | WORKABLE |
+| B | Head To Head（正面对决） | “霓虹都市对水墨武侠，谁拿年度游戏？” | 75 | 55 | 65 | 85 | 90 | 74 | 66 | WORKABLE |
+| C | The Deadline（截止时间） | “投票 12 月 10 日早上 9 点截止，你的一票能改结果。” | 85 | 80 | 90 | 55 | 85 | 79 | 69 | WORKABLE |
+| **胜出：A+C+B 融合** | **数字 + 截止 + 对决** | **“8 对 5，投票 12 月 10 日早上 9 点截止——你的一票，能改结果。”** | 90 | 80 | 90 | 75 | 80 | 83 | **80** | **STRONG** |
+
+- **口播钩子**（0–2 秒说出）：“8 对 5，投票 12 月 10 日早上 9 点截止——你的一票，能改结果。”
+- **屏上钩子**（第 1 帧就上，≤6 词）：“8 对 5 · 12 月 10 日 9 点截止”
+
+### 5.3 整体设定（全片锁定，逐字复现）
+
+- **画幅**：竖屏 9:16，1080×1920。**总时长约 18 秒，4 个镜头**（每镜 2–8 秒，独立生成、后期拼接；别一次生成 15 秒以上）。
+- **风格块 A · 金色奖杯（跨镜锁定，镜头 1 和镜头 4 逐字复现）**：`a golden game awards trophy, brushed gold surface with fine scratches and fingerprints, an art-deco winged figure on top, black marble base with a hairline crack on the front edge`（瑕疵锚点：细划痕、指纹、底座发丝裂纹——每镜必复现）。
+- **风格块 B · 霓虹都市（镜头 2）**：`a rain-soaked neon open-world crime saga city at night, pink and cyan neon signs reflecting on wet asphalt, a young driver in a worn leather jacket, his face kept in shadow`（瑕疵锚点：夹克袖口磨损、车漆雨水渍）。
+- **风格块 C · 水墨武侠（镜头 3）**：`an ink-wash wuxia swordsman in white robes standing in a bamboo forest, his robe hem stained with mud, his sword scabbard worn at the edge`（瑕疵锚点：衣角泥点、剑鞘磨损）。
+- **氛围锁定（全片逐字复制，禁止逐镜改写）**：`Shot on ARRI Alexa Mini with Panavision C-series 35mm, f/4. Low-saturation blue-grey base with warm golden highlights, Hollywood teal-and-orange grade, subtle film grain.`
+- **呼吸行（每镜原样粘贴）**：`Handheld camera with an extremely subtle, breathing-like drift throughout.`
+- **声音行（每镜按场景写，无对白时用）**：`No music. Only natural on-set ambient sound.`
+- **模型建议**：Kling 3.0 拍动作镜头（镜头 2、3）；Veo 3.1 拍主镜头（镜头 1、4，无对白所以不用口型优势，选它是因为画面控制力强）；即梦 Seedance 2.0 可作中文场景备选。**重抽预算 5–10×**。
+- **安全区**：字幕与关键信息放在 y=230 至 y=1440 之间，右侧 230px 留空；字幕每卡 ≤6 词，钩子卡第 1 帧就上。
+
+### 5.4 镜头 1（0–2 秒）：冷开场钩子 —— 奖杯特写
+
+**中文说明**：先生成这一镜，钩子成立再搭后面的。黑暗中奖杯金光一闪，急推定格。
+
+**英文生成提示词（给 Veo 3.1 / Kling 3.0，直接复制）**：
+
+```
+[Cinematography] Shot on ARRI Alexa Mini with Panavision C-series 35mm, f/4.
+Low-saturation blue-grey base with warm golden highlights, Hollywood teal-and-orange grade, subtle film grain.
+[Subject] A golden game awards trophy, brushed gold surface with fine scratches and fingerprints,
+an art-deco winged figure on top, black marble base with a hairline crack on the front edge.
+[Action] Beat 1 (0-30%): the trophy stands in darkness, a single warm glint sweeps across the winged figure.
+Beat 2 (30-70%): the glint keeps travelling down the brushed gold surface, over the fine scratches and fingerprints,
+never fully settling, the gold catching light again and again.
+Beat 3 (70-100%): the camera holds on the winged figure in extreme close-up, the gold shimmering faintly, never fully still.
+[Camera] Crash zoom into the trophy, then hold. Handheld camera with an extremely subtle, breathing-like drift throughout.
+[Sound] No music. Only natural on-set ambient sound: distant applause in an awards hall, a low room hum.
+[Negative] blurry, low resolution, watermark, text overlay, logo, distorted geometry, oversaturated,
+plastic skin, glossy CG render, flat even studio lighting, flawless surfaces, frame flicker, ghosting, dead static camera.
+[Format] Vertical 9:16, 1080x1920, 2 seconds, single continuous shot.
+```
+
+**中文生成提示词（给即梦 Seedance 2.0，直接复制）**：
+
+```
+ARRI Alexa Mini + Panavision C 系列 35mm，f/4；低饱和灰蓝底色 + 暖金高光，好莱坞青橙调色，轻微胶片颗粒。
+一座金色游戏颁奖奖杯，拉丝金面有细划痕和指纹，顶部是装饰艺术风格展翅人像，黑色大理石底座前缘有一道发丝裂纹。
+Beat 1（0–30%）：奖杯立于黑暗中，一道暖金光扫过展翅人像。Beat 2（30–70%）：金光持续沿拉丝金面下移，掠过细划痕和指纹，永不完全停住，金面一次次反光。Beat 3（70–100%）：镜头定格在展翅人像极近特写，金光微微闪烁，永不完全静止。
+急推（crash zoom）推向奖杯，然后定住。手持拍摄，全程保持极其轻微的、如呼吸般的镜头浮动。
+无配乐，仅保留现场同期声：颁奖厅远处掌声、低沉房间嗡鸣。
+模糊、低分辨率、水印、文字叠加、logo、变形几何、过饱和、塑料质感、光泽 CG 渲染、扁平均匀棚拍光、完美无瑕表面、帧闪烁、重影、死气沉沉固定机位。
+竖屏 9:16，1080×1920，2 秒，单镜头一镜到底。
+```
+
+**A 后期加（不在生成提示词里）**：屏上文字第 1 帧上“8 对 5 · 12 月 10 日 9 点截止”；口播从 0 秒起：“8 对 5，投票 12 月 10 日早上 9 点截止——你的一票，能改结果。”
+
+### 5.5 镜头 2（2–6 秒）：霓虹都市 —— 雨夜追逐
+
+**中文说明**：GTA6 的致敬描述，不用 IP 名。司机不露正脸（剪影为主），避免面部一致性负担。
+
+**英文生成提示词（给 Kling 3.0，直接复制）**：
+
+```
+[Cinematography] Shot on Sony Venice with Canon K-35 lenses.
+Low-saturation blue-grey night grade, neon pink and cyan highlights, wet asphalt reflections, subtle film grain.
+[Subject] A rain-soaked neon open-world crime saga city at night, pink and cyan neon signs reflecting on wet asphalt.
+A young driver in a worn leather jacket with frayed cuffs, his face kept in shadow, gripping the steering wheel of a sports car
+with rain-streaked paint.
+[Action] Beat 1 (0-30%): the driver keeps turning the wheel left and right in short repeated corrections,
+the car swaying through the rain, never fully straightening.
+Beat 2 (30-70%): neon sign reflections keep sliding across the rain-streaked car paint, the wipers sweeping again and again,
+never fully clearing the glass.
+Beat 3 (70-100%): the driver leans forward, hands tightening on the wheel, eyes fixed ahead through the rain, never fully still.
+[Camera] Lateral tracking shot following the car from the side. Handheld camera with an extremely subtle, breathing-like drift throughout.
+[Sound] No music. Only natural on-set ambient sound: rain on asphalt, low engine growl, tires splashing through puddles.
+[Negative] blurry, low resolution, watermark, text overlay, logo, distorted face, asymmetrical eyes,
+extra fingers, deformed hands, melted geometry, oversaturated, plastic skin, glossy CG render, video-game look,
+flat even studio lighting, flawless surfaces, frame flicker, ghosting, dead static camera.
+[Format] Vertical 9:16, 1080x1920, 4 seconds, single continuous shot.
+```
+
+**中文生成提示词（给即梦 Seedance 2.0，直接复制）**：
+
+```
+Sony Venice + Canon K-35 镜头；低饱和灰蓝夜景，霓虹粉蓝高光，湿地面反射，轻微胶片颗粒。
+雨夜霓虹都市开放世界，粉蓝霓虹招牌倒映在湿沥青路面；一个穿旧皮夹克（袖口磨损）的年轻司机，脸藏在阴影里，双手握着跑车方向盘，车漆挂着雨水渍。
+Beat 1（0–30%）：司机连续短促地左右打方向盘，车身在雨中摆动，永不完全回正。Beat 2（30–70%）：霓虹倒影持续滑过挂着雨水的车漆，雨刮一次次扫过，永不完全刮净玻璃。Beat 3（70–100%）：司机前倾身体，双手收紧方向盘，眼睛穿过雨幕盯着前方，永不完全静止。
+侧向跟拍（lateral tracking），从侧面跟拍车辆。手持拍摄，全程保持极其轻微的、如呼吸般的镜头浮动。
+无配乐，仅保留现场同期声：雨声、引擎低鸣、轮胎溅水声。
+模糊、低分辨率、水印、文字叠加、logo、面部扭曲、不对称眼睛、多余手指、变形的手、融化几何、过饱和、塑料皮肤、光泽 CG 渲染、游戏感、扁平均匀棚拍光、完美无瑕表面、帧闪烁、重影、死气沉沉固定机位。
+竖屏 9:16，1080×1920，4 秒，单镜头一镜到底。
+```
+
+**A 后期加**：屏上文字“GTA6 · 8 项提名”（剪辑阶段加，可用真名）；口播（2–6 秒）：“一边是 8 项提名的霓虹都市——”
+
+### 5.6 镜头 3（6–10 秒）：水墨武侠 —— 竹林一剑
+
+**中文说明**：影之刃零的致敬描述，不用 IP 名。与镜头 2 用 match cut 连接（剑光一闪切到竹林）。
+
+**英文生成提示词（给 Kling 3.0，直接复制）**：
+
+```
+[Cinematography] Shot on Kodak 35mm with bleach bypass.
+Ink-wash grey base with a single touch of vermilion red, high contrast, subtle film grain.
+[Subject] An ink-wash wuxia swordsman in white robes standing in a bamboo forest,
+his robe hem stained with mud, his sword scabbard worn at the edge.
+[Action] Beat 1 (0-30%): the swordsman keeps flicking his wrist in short repeated flourishes,
+the sword tip tracing small circles in the air, never fully coming to rest.
+Beat 2 (30-70%): bamboo leaves keep drifting down around him, his robe hem swaying with each turn,
+the sword light flashing between the leaves again and again, never fully fading.
+Beat 3 (70-100%): he draws the sword half out of its worn scabbard and holds, blade catching a cold glint,
+his shoulders rising and falling with slow breathing, never fully still.
+[Camera] Slow cinematic arc orbiting 180 degrees around the swordsman. Handheld camera with an extremely subtle, breathing-like drift throughout.
+[Sound] No music. Only natural on-set ambient sound: bamboo leaves rustling, sword cutting the wind.
+[Negative] blurry, low resolution, watermark, text overlay, logo, distorted face, asymmetrical eyes,
+extra fingers, deformed hands, melted geometry, oversaturated, plastic skin, glossy CG render, 3D cartoon,
+anime shading, flat even studio lighting, flawless surfaces, frame flicker, ghosting, dead static camera.
+[Format] Vertical 9:16, 1080x1920, 4 seconds, single continuous shot.
+```
+
+**中文生成提示词（给即梦 Seedance 2.0，直接复制）**：
+
+```
+Kodak 35mm 漂白旁路；水墨灰底色 + 一抹朱红，高对比，轻微胶片颗粒。
+水墨武侠白衣剑客立于竹林中，衣角沾着泥点，剑鞘边缘磨损。
+Beat 1（0–30%）：剑客连续短促地挽剑花，剑尖在空中画小圈，永不完全停住。Beat 2（30–70%）：竹叶持续飘落，衣角随每次转身摆动，剑光在竹叶间一次次闪烁，永不完全熄灭。Beat 3（70–100%）：他将剑从磨损的剑鞘中拔出一半定住，剑刃映着冷光，肩膀随缓慢呼吸起伏，永不完全静止。
+缓慢环绕（slow cinematic arc），绕剑客 180 度。手持拍摄，全程保持极其轻微的、如呼吸般的镜头浮动。
+无配乐，仅保留现场同期声：竹叶沙沙、剑刃破风声。
+模糊、低分辨率、水印、文字叠加、logo、面部扭曲、不对称眼睛、多余手指、变形的手、融化几何、过饱和、塑料皮肤、光泽 CG 渲染、3D 卡通、动漫阴影、扁平均匀棚拍光、完美无瑕表面、帧闪烁、重影、死气沉沉固定机位。
+竖屏 9:16，1080×1920，4 秒，单镜头一镜到底。
+```
+
+**A 后期加**：屏上文字“影之刃零 · 5 项提名”；口播（6–10 秒）：“一边是 5 项入围的水墨武侠——”
+
+### 5.7 镜头 4（10–18 秒）：收尾 —— 奖杯回正 + 投票截止 + 引导评论
+
+**中文说明**：风格块 A（奖杯）逐字复现，氛围措辞与镜头 1 逐字相同。结尾回响钩子词“8 对 5”，形成 loop。
+
+**英文生成提示词（给 Veo 3.1，直接复制）**：
+
+```
+[Cinematography] Shot on ARRI Alexa Mini with Panavision C-series 35mm, f/4.
+Low-saturation blue-grey base with warm golden highlights, Hollywood teal-and-orange grade, subtle film grain.
+[Subject] A golden game awards trophy, brushed gold surface with fine scratches and fingerprints,
+an art-deco winged figure on top, black marble base with a hairline crack on the front edge.
+Two ribbons of light, one neon pink-cyan and one ink-wash grey with vermilion, keep flowing around the trophy.
+[Action] Beat 1 (0-30%): the trophy keeps rotating slowly on its black marble base,
+the two ribbons of light circling it, never fully merging.
+Beat 2 (30-70%): the neon ribbon and the ink ribbon keep crossing over the brushed gold surface,
+over the fine scratches and fingerprints, the gold catching light again and again, never fully settling.
+Beat 3 (70-100%): the trophy slows to a hold facing the camera, both ribbons settling into a faint glow around the base,
+the winged figure catching one last warm glint, never fully still.
+[Camera] Slow dolly pull-back revealing the trophy centered in frame. Handheld camera with an extremely subtle, breathing-like drift throughout.
+[Sound] No music. Only natural on-set ambient sound: awards hall applause rising, a single bell tone.
+[Negative] blurry, low resolution, watermark, text overlay, logo, distorted geometry, oversaturated,
+plastic skin, glossy CG render, flat even studio lighting, flawless surfaces, frame flicker, ghosting, dead static camera.
+[Format] Vertical 9:16, 1080x1920, 8 seconds, single continuous shot.
+```
+
+**中文生成提示词（给即梦 Seedance 2.0，直接复制）**：
+
+```
+ARRI Alexa Mini + Panavision C 系列 35mm，f/4；低饱和灰蓝底色 + 暖金高光，好莱坞青橙调色，轻微胶片颗粒。
+一座金色游戏颁奖奖杯，拉丝金面有细划痕和指纹，顶部是装饰艺术风格展翅人像，黑色大理石底座前缘有一道发丝裂纹；两道光带（一道霓虹粉蓝、一道水墨灰配朱红）持续绕着奖杯流动。
+Beat 1（0–30%）：奖杯在黑色大理石底座上持续缓慢旋转，两道光带绕着它转，永不完全交汇。Beat 2（30–70%）：霓虹光带与水墨光带持续掠过拉丝金面、掠过细划痕和指纹，金面一次次反光，永不完全停住。Beat 3（70–100%）：奖杯缓缓停住正对镜头，两道光带在底座周围沉成微光，展翅人像映着最后一道暖金光，永不完全静止。
+缓慢拉远（slow dolly pull-back），奖杯居中。手持拍摄，全程保持极其轻微的、如呼吸般的镜头浮动。
+无配乐，仅保留现场同期声：颁奖厅掌声渐起、一声钟鸣。
+模糊、低分辨率、水印、文字叠加、logo、变形几何、过饱和、塑料质感、光泽 CG 渲染、扁平均匀棚拍光、完美无瑕表面、帧闪烁、重影、死气沉沉固定机位。
+竖屏 9:16，1080×1920，8 秒，单镜头一镜到底。
+```
+
+**A 后期加**：屏上文字依次出现——“投票 12 月 10 日早上 9 点截止”（10 秒）→“你站谁？评论区见”（14 秒）→结尾定格“8 对 5”（17 秒，loop 回钩子）；口播（10–18 秒）：“投票 12 月 10 日早上 9 点截止。你站谁？评论区见。”
+
+### 5.8 给 A 的执行清单
+
+1. **生成顺序**：先生成镜头 1（冷开场），钩子成立再搭后面；再生成镜头 4（末镜）和镜头 1 对照，奖杯造型锁死（风格块 A 的划痕、指纹、底座裂纹三处瑕疵锚点必须都在）；最后生成镜头 2、3。
+2. **模型**：镜头 2、3 用 Kling 3.0（动作强）；镜头 1、4 用 Veo 3.1（画面控制力强）；即梦 Seedance 2.0 作备选（中文场景）。**每镜重抽预算 5–10 次**，困难镜头可到 20+ 次，这是正常成本不是浪费。
+3. **一致性检查**：镜头 1 和镜头 4 的奖杯并排对比，通过后再跑全片；镜头 2 与镜头 3 之间用 match cut（剑光 / 霓虹闪）连接，Exit 与 Entry 要呼应。
+4. **剪辑（Remotion + FFmpeg）**：4 镜拼接约 18 秒；字幕烧录、词级同步、每卡 ≤6 词；钩子卡第 1 帧就上；字幕与关键信息放在 y=230–1440 安全区内，右侧 230px 留空；先统一肤色与曝光再套风格；结尾 loop 回“8 对 5”。
+5. **口播与屏上文字**：口播全文——“8 对 5，投票 12 月 10 日早上 9 点截止——你的一票，能改结果。一边是 8 项提名的霓虹都市——一边是 5 项入围的水墨武侠——投票 12 月 10 日早上 9 点截止。你站谁？评论区见。”屏上文字用真名（GTA6 / 影之刃零）没问题，因为是剪辑阶段加的。
+6. **发布**：12 月 6 日发（投票 12 月 10 日早上 9 点截止，提前 4 天造势）；标题带 TGA 和投票截止时间；评论区置顶投票截止时间。
